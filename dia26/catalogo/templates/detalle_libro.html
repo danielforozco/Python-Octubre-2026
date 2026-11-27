@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block contenido_dinamico %}
+    <h2>Detalle del libro</h2>
+    <ul>
+        <li>id: {{ libro.id }}</li>
+        <li>titulo: {{ libro.titulo }}</li>
+        <li>autor: {{ libro.autor }}</li>
+        <li>anio: {{ libro.anio }}</li>
+    </ul>
+{% endblock %}
