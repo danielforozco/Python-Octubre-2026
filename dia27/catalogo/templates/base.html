@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Librería Central Virtual</title>
+    </head>
+<body>
+    <header>
+        <h1>📖 <a href="/catalogo/">Librería Central Virtual</a></h1><hr>
+        <nav>
+            <ul>
+                <li><a href="/catalogo/">Catálogo</a></li>
+                <li><a href="/libro/nuevo/">Autores</a></li>
+                <li><a href="/admin/">Categorías</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <!-- AQUÍ INYECTAMOS UN AGUJERO NEGRO QUE RELLENARÁN OTROS ARCHIVOS HTML -->
+    {% block contenido_dinamico %}{% endblock %}
+    </main>
+    <footer>
+        <p>&copy; 2023 Librería Central Virtual. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block contenido_dinamico %}
+    <h2>Catálogo General</h2>
+    <a href="/libro/nuevo/"> [+ Nuevo libro] </a>
+    <ul>
+        {% for elemento in libros %}
+            <li>
+                {{ elemento.titulo }} 
+                <a href="/libro/{{ elemento.id }}/"> [+ Ver ficha] </a>
+                <a href="/libro/{{ elemento.id }}/editar/"> [+ Editar] </a>
+                <a href="/libro/{{ elemento.id }}/borrar/"> [+ Borrar] </a>
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}

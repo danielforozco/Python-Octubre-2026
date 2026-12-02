@@ -1,0 +1,13 @@
+[project]
+name = "api-libreria"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "psycopg2-binary",
+    "bcrypt",
+    "PyJWT"
+]
+
+[tool.vercel]
+entrypoint = "main:app"
